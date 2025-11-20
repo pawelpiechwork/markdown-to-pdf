@@ -1,0 +1,21 @@
+# Ignore generated PDFs and src files
+output/
+markdown_documents/
+
+# Ignore LaTeX intermediate files
+*.aux
+*.log
+*.toc
+*.nav
+*.snm
+*.vrb
+*.backup
+*.tmp
+*.fls
+*.fdb_latexmk
+
+# Ignore environment variables
+.env
+
+# Ignore macOS specific files
+.DS_Store

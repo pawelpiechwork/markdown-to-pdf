@@ -1,0 +1,7 @@
+services:
+  pandoc:
+    image: pandoc/latex:latest
+    working_dir: /data
+    volumes:
+      - ./:/data
+    entrypoint: ["/bin/sh", "/data/generate-pdfs.sh"]

@@ -1,0 +1,18 @@
+% Page layout
+\usepackage[margin=2.5cm]{geometry}
+
+% Images
+\usepackage{graphicx}
+
+% Better figure placement control
+\usepackage{float}
+
+% Force all figures to use H placement
+% (prevents LaTeX from moving them)
+\let\origfigure\figure
+\let\endorigfigure\endfigure
+\renewenvironment{figure}[1][H]{\origfigure[H]}{\endorigfigure}
+
+% Start each section on a new page
+\let\oldsection\section
+\renewcommand{\section}{\clearpage\oldsection}
