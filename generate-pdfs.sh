@@ -14,7 +14,9 @@ for f in "$INPUT_DIR"/*.md; do
 
   pandoc "$f" -o "$OUTPUT_DIR/$name.pdf" \
     --from=markdown --to=latex --pdf-engine=xelatex \
-    --include-in-header="$LATEX_DIR/header.tex"
+    --include-in-header="$LATEX_DIR/header.tex" \
+    --resource-path="$INPUT_DIR:."
+
 done
 
 echo "All files converted successfully."
